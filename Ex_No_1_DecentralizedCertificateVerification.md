@@ -39,5 +39,12 @@ High-Level Overview:
 ● Enables quick verification by employers or other institutions.
 ● Shows how blockchain can be used in education and credential verification.
 ```
-# Result:
 
+<img width="1912" height="838" alt="Screenshot 2026-12-02 091540" src="https://github.com/user-attachments/assets/c8e20bd2-1094-4bd4-817e-6e0b0a3dc954" />
+
+
+
+
+
+# Result:
+Thus, the experiment to develop a smart contract for issuing and verifying academic certificates on Ethereum has been completed successfully and the output is verified.
